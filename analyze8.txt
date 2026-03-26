@@ -1,0 +1,20 @@
+Analyzing yolchi_app...
+
+  error - lib\features\home\home_screen.dart:160:34 - The getter 'taxiStatus' isn't defined for the type 'HomeProvider'. Try importing the library that defines 'taxiStatus', correcting the name to the name of an existing getter, or defining a getter or field named 'taxiStatus'. - undefined_getter
+  error - lib\features\home\home_screen.dart:270:28 - The getter 'taxiStatus' isn't defined for the type 'HomeProvider'. Try importing the library that defines 'taxiStatus', correcting the name to the name of an existing getter, or defining a getter or field named 'taxiStatus'. - undefined_getter
+  error - lib\features\home\home_screen.dart:273:30 - The getter 'taxiStatus' isn't defined for the type 'HomeProvider'. Try importing the library that defines 'taxiStatus', correcting the name to the name of an existing getter, or defining a getter or field named 'taxiStatus'. - undefined_getter
+  error - lib\features\home\home_screen.dart:280:26 - The getter 'taxiStatus' isn't defined for the type 'HomeProvider'. Try importing the library that defines 'taxiStatus', correcting the name to the name of an existing getter, or defining a getter or field named 'taxiStatus'. - undefined_getter
+  error - lib\features\home\home_screen.dart:304:26 - The getter 'taxiStatus' isn't defined for the type 'HomeProvider'. Try importing the library that defines 'taxiStatus', correcting the name to the name of an existing getter, or defining a getter or field named 'taxiStatus'. - undefined_getter
+  error - lib\features\home\home_screen.dart:305:30 - The getter 'taxiStatus' isn't defined for the type 'HomeProvider'. Try importing the library that defines 'taxiStatus', correcting the name to the name of an existing getter, or defining a getter or field named 'taxiStatus'. - undefined_getter
+  error - lib\features\home\home_screen.dart:309:26 - The getter 'taxiStatus' isn't defined for the type 'HomeProvider'. Try importing the library that defines 'taxiStatus', correcting the name to the name of an existing getter, or defining a getter or field named 'taxiStatus'. - undefined_getter
+  error - lib\features\home\home_screen.dart:310:24 - The method 'cancelSearch' isn't defined for the type 'HomeProvider'. Try correcting the name to the name of an existing method, or defining a method named 'cancelSearch'. - undefined_method
+  error - lib\features\home\home_screen.dart:312:24 - The method 'cancelSearch' isn't defined for the type 'HomeProvider'. Try correcting the name to the name of an existing method, or defining a method named 'cancelSearch'. - undefined_method
+  error - lib\features\onboarding\onboarding_screen.dart:55:8 - '_OnboardingScreenState.build' ('void Function(BuildContext)') isn't a valid override of 'State.build' ('Widget Function(BuildContext)'). - invalid_override
+           - The member being overridden at E:\flutter\packages\flutter\lib\src\widgets\framework.dart:1461:10.
+  error - lib\features\onboarding\onboarding_screen.dart:58:10 - The name 'build' is already defined. Try renaming one of the declarations. - duplicate_definition
+           - The first definition of this name at lib\features\onboarding\onboarding_screen.dart:55:8.
+  error - lib\features\onboarding\onboarding_screen.dart:74:17 - The named parameter 'filter' isn't defined. Try correcting the name to an existing named parameter's name, or defining a named parameter with the name 'filter'. - undefined_named_parameter
+  error - lib\features\onboarding\onboarding_screen.dart:74:25 - Undefined name 'ImageFilter'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+warning - lib\features\home\home_screen.dart:4:8 - Unused import: '../../shared/widgets/glass_card.dart'. Try removing the import directive. - unused_import
+
+14 issues found.
